@@ -1,0 +1,133 @@
+.article-detail p{
+  font-size: 16px !important;
+  word-break: auto-phrase;
+}
+.article-detail p a{
+  font-size: 16px !important;
+  word-break: auto-phrase !important;
+}
+.article-detail a{
+  @apply underline text-brandSecondary;
+}
+.article-detail a:hover{
+  @apply !no-underline;
+}
+.article-detail table {
+ background-color: #f4f4f4;
+ padding: 16px;
+ display: flex;
+ overflow: scroll;
+ flex-flow: column;
+}
+.article-detail table tr{
+  display: flex;
+  justify-content: space-between;
+}
+.article-detail table tr  th {
+  text-align: left;
+  padding-bottom: 10px;
+  flex: 1;
+  
+}
+.article-detail table tr  td {
+  padding-right: 20px;
+  flex: 1;
+}
+.article-detail ul {
+  list-style: disc !important;
+  @apply pl-4
+}
+.article-detail .p-4 span p {
+  @apply !text-body mb-2
+}
+.article-detail ul li ul{
+  @apply !pl-4
+}
+.article-detail ol{
+  list-style-type:decimal;
+  @apply pl-4
+}
+.article-detail ol li{
+ margin-bottom: 4px;
+}
+
+.articleBtn  a{
+  @apply no-underline text-white;
+}
+
+.custom-table {
+  width: 100%!important;
+  table-layout: fixed!important;
+  display: inline-table !important;
+  font-size: 14px!important;
+}
+.custom-table tr {
+  vertical-align: top;
+}
+.custom-table tr td, .custom-table tr th{
+  padding:12px!important;
+
+}
+.custom-table tr td p
+{
+  font-size: 14px!important;
+}
+.custom-table tbody tr:first-child {
+  border-bottom: 1px solid #c4c4c4!important;
+}
+
+.article-detail blockQuote
+{
+  background-color: #f4f4f4;
+  padding:32px;
+  border-left: 4px solid #003d2a;
+
+}
+.article-detail .cbga_text{
+  @apply mt-3 !text-[13px];
+}
+.article-detail h2
+{
+  font-size: 24px;
+}
+.article-detail h3
+{
+  font-size: 20px;
+}
+p:empty {
+  display: none;
+}
+
+.article-detail .badges-block {
+  @apply !flex items-center
+ }
+ .article-detail .badges-block img{
+   @apply w-10
+  }
+  .article-detail .badges-block a{
+   @apply !mt-0
+  }
+  .article-detail .productBlock h3 + h3 {
+    @apply !mt-0
+  } 
+  .article-detail .productBlock h3 + h3 {
+    @apply !mt-0
+  }
+ @media (max-width:767.98px) {
+  section.embla__wrapper.embla_ShopSlider.embla_relatedArticle.embla_sterlingRecepieSlider .embla__row .embla__container .embla__slide{
+    @apply !basis-[54.5%] mb-0
+  }
+ }
+ @media (max-width:576.98px) {
+  section.embla__wrapper.embla_ShopSlider.embla_relatedArticle.embla_sterlingRecepieSlider .embla__row .embla__container .embla__slide{
+    @apply !basis-[80.5%] mb-0
+  }
+ }
+ @media (max-width:413.98px) {
+  section.embla__wrapper.embla_ShopSlider.embla_relatedArticle.embla_sterlingRecepieSlider .embla__row .embla__container .embla__slide{
+    @apply !basis-[90.5%]
+  }
+ }
+ .article-detail .articleLinkButton{
+  @apply inline-flex items-center justify-center font-normal transition relative overflow-hidden z-[1] border-[1px] text-center cursor-pointer before:content-[''] before:absolute before:inset-0 before:w-[150%] before:h-full before:transform before:translate-x-[-120%] before:skew-x-[-35deg] before:origin-[0_0] before:transition-transform before:duration-[1s] before:ease-[cubic-bezier(0.07,0.51,0.12,1)] before:z-[-1] hover:before:translate-x-0 focus:before:translate-x-0 bg-brandSecondary before:bg-white border-brandSecondary hover:border-brandSecondary focus:border-brandSecondary hover:bg-brandSecondary focus:bg-brandSecondary hover:!text-brandSecondary focus:!text-brandSecondary rounded-full px-6 py-2 !text-white !no-underline
+ }

@@ -1,0 +1,102 @@
+
+/*- slick-csss--*/
+.autocomplete-search {
+    @apply border-none;
+  }
+
+  .radiuslr {
+    @apply rounded-t-[6px] rounded-b-[6px];
+  }
+ 
+  .acccordian-header {
+    @apply pl-0 pr-[5px] font-bold text-base;
+
+  }
+  .accordian-body > div {
+    @apply p-0 pb-[16px];
+  }
+  @media (min-width:1023px){
+    .voilauto{
+      @apply h-[calc(100%-6px)];
+    }
+    .voilaImage{
+      @apply w-full md:w-[80%] lg:w-[98%] 2lg:w-full lg:max-w-full lg:mt-[0px] lg:object-cover rounded-[38px] lg:rounded-[12px] lg:min-h-[319px] m-auto bg-no-repeat bg-top;
+    }
+    .voilaImage{
+      background-size: 100% 100%;
+    }
+    .voilaImagewithslide{
+    @apply  h-[calc(100%-74px)]
+    }
+}
+
+@media (min-width:768px) and (max-width: 1023.98px){
+  .voilaImage{
+    background-size: 100% 100%;
+    @apply w-full h-full
+  }
+  .voilaImage {
+    object-fit: cover;
+    border-radius: 12px;
+    width: 98%;
+    max-width: 100%;
+    min-height: 319px;
+    margin-top: 0;
+    }
+  .voilauto{
+    @apply h-[calc(100%-10px)] w-full;
+  }
+}
+@media (min-width:768px) and (max-width: 1023.98px){
+.voilaImagewithslide{
+  @apply  h-[calc(100%-10px)]
+  }
+}
+  @media (min-width:992px) and (max-width:1299px){
+    .voila{
+     @apply !px-0
+    }
+  }
+  @media (max-width:1199px){
+    .HomeSliderRight{
+      @apply !pr-0;
+    }
+  }
+  @media (max-width:1023px) { 
+  .recipes-featured-cards-row .flex-col {
+    @apply min-w-[30%];
+   }
+   .recipes-featured-cards-row>.flex-col{
+    @apply max-w-[30%];
+  }
+
+  }
+
+  @media (max-width: 767.1px) { 
+      .voilaImage{
+    height: auto;
+  }
+  .recipes-featured-cards-row .flex-col {
+    @apply min-w-[48%];
+  }
+  .recipes-featured-cards-row>.flex-col{
+    @apply max-w-[48%];
+  }
+}
+@media (max-width: 413px) {
+  .recipes-featured-cards-row .flex-col {
+    @apply min-w-[49%];
+  }
+
+  .recipes-featured-cards-row>.flex-col {
+    @apply max-w-[49%];
+  }
+}
+@media (max-width: 374px) { 
+  .recipes-featured-cards-row .flex-col {
+    @apply min-w-[90%];
+  }
+  .recipes-featured-cards-row>.flex-col{
+    @apply max-w-[90%];
+  }
+}

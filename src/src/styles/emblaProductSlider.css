@@ -1,0 +1,45 @@
+.embla_ProductSlider .embla__slide>div{
+  @apply bg-white rounded-xl;
+}
+.grillingGuideProducts .embla__wrapper  .embla__slide>div{
+   @apply bg-white rounded-xl;
+}
+@media (min-width: 1023.98px) {
+  .embla__wrapper.embla_ProductSlider{
+    @apply ml-0
+  }
+}
+@media (max-width: 1024.98px) {
+  .embla__wrapper.embla_ProductSlider .embla__row .embla__container .embla__slide {
+   @apply max-w-[220px];
+ }
+ .embla__wrapper.embla_ProductSlider .embla__controls {
+   @apply !hidden;
+ }
+ .embla__wrapper.embla_ProductSlider .embla__container {
+  @apply ml-[-6px]
+ }
+
+}
+@media (max-width: 991.98px) {
+  .embla_readyforyouSlider .embla__container .embla__slide{
+    @apply !basis-[42%] 
+  }
+}
+@media (max-width: 767.98px) {
+.embla_readyforyouSlider .embla__container .embla__slide{
+  @apply !basis-[70%] !pl-2
+}
+.embla_readyforyouSlider .embla__container {
+  @apply ml-2
+}
+.embla_readyforyouSlider .embla__container .embla__slide img{
+  @apply h-[250px]
+}
+}
+
+@media (max-width: 479.98px) {
+  .embla__wrapper.embla_ProductSlider .embla__container {
+    @apply ml-[-13px]
+   }
+}

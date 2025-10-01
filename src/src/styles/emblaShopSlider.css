@@ -1,0 +1,246 @@
+.embla__wrapper.embla_ExclusiveSlider {
+  @apply overflow-hidden;
+}
+
+.embla__wrapper.embla_ShopSlider .embla__row .embla__viewport,
+.embla__wrapper.embla_ExclusiveSlider .embla__row .embla__viewport {
+  @apply py-0 px-[6px];
+}
+
+.embla__wrapper.recipes-slider .embla__row .embla__viewport,
+.embla__wrapper.articles-slider .embla__row .embla__viewport {
+  @apply pb-1
+}
+
+.embla__wrapper.recipes-slider .embla__row .embla__container .embla__slide>div {
+  @apply h-full
+}
+
+@media (min-width: 1201px) and (max-width: 1299px) {
+  .offersslider .embla__slide {
+    @apply !basis-[24.9%]
+  }
+}
+
+@media (max-width: 1200px) {
+  .embla__wrapper.embla_ShopSlider {
+    @apply overflow-hidden
+  }
+
+  .embla__wrapper.searchproductSlider .embla__row .embla__container .embla__slide {
+    @apply pl-0
+  }
+
+  .embla__wrapper.searchproductSlider .embla__row .embla__container {
+
+    @apply gap-[24px] mr-[8px] pl-[25px];
+  }
+
+}
+
+@media (max-width: 1024px) {
+  .embla__wrapper {
+    --slide-spacing: 0;
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__viewport,
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__viewport {
+    @apply py-0 pr-[24px];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row,
+  .embla__wrapper.embla_ExclusiveSlider .embla__row {
+    @apply mx-[-8px];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container {
+
+    @apply gap-[24px] mr-[8px] pl-0;
+  }
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container {
+    @apply mr-[8px] pl-0 gap-0;
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container {
+    @apply pl-0 flex-grow-0 flex-shrink-0 !basis-[32%];
+  }
+
+  .embla__slide .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide {
+    @apply pl-0 flex-grow-0 flex-shrink-0;
+  }
+
+  .embla__wrapper.searchproductSlider.recipes-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[36%];
+  }
+
+  .embla__wrapper.searchproductSlider.articles-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[40%];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__controls,
+  .embla__wrapper.embla_ExclusiveSlider .embla__controls {
+    @apply !hidden;
+  }
+
+  .embla__wrapper.searchproductSlider .embla__row .embla__viewport {
+    @apply overflow-auto;
+  }
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide {
+    @apply pl-[16px];
+  }
+
+
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide:last-child {
+    @apply pr-[5px]
+  }
+
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide, .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0;
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container {
+    @apply ml-1;
+  }
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container {
+    @apply ml-1;
+  }
+}
+
+@media (max-width: 991.91px) {
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container .embla__slide {
+    @apply pl-0 flex-grow-0 flex-shrink-0 !basis-[28%];
+  }
+
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container {
+    @apply -ml-[16px];
+  }
+
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container .embla__slide {
+    @apply pl-[16px];
+  }
+}
+
+@media (max-width: 767.91px) {
+  .embla__wrapper.searchproductSlider .embla__row .embla__viewport {
+    @apply pl-[10px];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__viewport {
+    @apply py-0 pr-[6px] p-[10px];
+  }
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__viewport {
+    @apply py-0 pr-[6px] p-[0px];
+  }
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container {
+    @apply !ml-[0];
+  }
+
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container {
+    @apply !ml-[-12px];
+  }
+
+  .embla__wrapper.searchproductSlider .embla__row .embla__container .embla__slide {
+    @apply !basis-[49%];
+  }
+
+  .embla__wrapper.searchproductSlider.products-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[30%];
+  }
+
+  .embla__wrapper.searchproductSlider .embla__row .embla__container {
+    @apply gap-[8px] mr-[8px];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container {
+    @apply ml-[0] gap-[8px];
+  }
+
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[43%];
+  }
+
+
+}
+
+@media (max-width: 540px) {
+  .embla__wrapper.searchproductSlider.products-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[48%];
+  }
+
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0
+  }
+
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide:last-child {
+    @apply mr-[5px]
+  }
+
+  .embla__wrapper.searchproductSlider.recipes-slider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[65%];
+  }
+
+  .embla__wrapper.searchproductSlider.articles-slider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[70%];
+  }
+
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide:last-child {
+    @apply mr-0 pr-0;
+
+  }
+}
+
+@media (max-width: 480px) {
+  .embla__wrapper.products-slider .embla__row .embla__container .embla__slide:last-child {
+    @apply mr-[5px]
+  }
+
+  .embla__wrapper.searchproductSlider.products-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[48%];
+  }
+
+  .embla__wrapper.searchproductSlider.recipes-slider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[65%];
+  }
+
+  .embla__wrapper.searchproductSlider.articles-slider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[70%];
+  }
+}
+
+@media (max-width:473px) {
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide,
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container .embla__slide {
+    @apply pl-[8px];
+  }
+
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container {
+    @apply !ml-[-8px];
+  }
+}
+
+@media (max-width: 413px) {
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container .embla__slide {
+    @apply flex-grow-0 flex-shrink-0 !basis-[75%];
+  }
+
+  .embla__wrapper.searchproductSlider.products-slider .embla__row .embla__container .embla__slide,
+  .embla__wrapper.searchproductSlider.articles-slider .embla__row .embla__container .embla__slide,
+  .embla__wrapper.searchproductSlider.recipes-slider .embla__row .embla__container .embla__slide {
+    @apply !basis-[80%];
+  }
+}
+
+@media (min-width:342px) and (max-width:374px) {
+
+  .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide,
+  .embla__wrapper.embla_featuredOfferSlider .embla__row .embla__container .embla__slide,
+  .productlistSlider .embla__row .embla__viewport .embla__container .embla__slide {
+    @apply !basis-[60%];
+  }
+}

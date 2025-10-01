@@ -1,0 +1,335 @@
+:root {
+  --poppins: "Poppins";
+}
+.gigya-screen .gigya-composite-control.gigya-composite-control-textbox .gigya-label,
+.gigya-screen .gigya-composite-control.gigya-composite-control-textbox .gigya-label .gigya-label-text{
+  @apply text-brandBlack !text-body !font-normal;
+  font-family: var(--poppins);
+}
+
+.common-gigya .gigya-layout-row .gigya-composite-control input[type="text"],
+.common-gigya .gigya-layout-row .gigya-composite-control input[type="password"],
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell .gigya-composite-control-password input[type="password"] {
+  @apply !text-brandBlack !text-base border-grey350 !h-[56px] !placeholder-brandBlack focus:shadow-none;
+}
+.common-gigya .gigya-layout-row .gigya-layout-cell.dob-wrapper {
+  @apply !w-1/3 box-border !px-1;
+}
+.common-gigya .gigya-layout-row select,
+.common-gigya .gigya-layout-row .gigya-layout-cell.dob-wrapper select {
+  @apply border-solid border-[1px] !border-grey350 h-[56px] !px-4 !appearance-none !bg-auto !text-base !text-brandBlack !outline-none !shadow-none focus:!border-grey350 focus:!shadow-none  !bg-arrow-down !bg-no-repeat focus:!border-solid focus:!border-[1px];
+  background-position: right center !important;
+  font-family: var(--poppins) !important;
+}
+.common-gigya .gigya-layout-row .gigya-composite-control.gigya-composite-control-submit {
+  @apply text-center;
+}
+.common-gigya .gigya-layout-row input[type="submit"], 
+.change-password .gigya-reset-password-form .gigya-layout-row
+  input[type="submit"] {
+  @apply bg-brandSecondary rounded-full text-body h-10 md:max-w-[143px] mx-auto hover:bg-brandSecondary;
+  font-family: var(--poppins);
+}
+
+.common-gigya .gigya-layout-row .gigya-composite-control {
+  @apply relative;
+}
+.common-gigya .gigya-screen.v2.gigya-update-profile-screen.portrait{
+  @apply !pb-0;
+}
+body .common-gigya h1.gigya-screen-caption {
+  @apply font-sans text-brandBlack !border-b-brandSecondary !border-b-4 !border-solid !max-w-full lgs:!max-w-[464px];
+}
+.common-gigya .gigya-layout-row .gigya-composite-control.gigya-composite-control-label {
+  @apply text-brandBlack !font-normal;
+}
+
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset{
+  @apply shadow-none border-0 p-0 m-0 [&_.gigya-info-message-strip]:hidden [&_.gigya-card-header.gigya-tfa-registration-method-header]:hidden;
+}
+
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card-body.gigya-container.gigya-container-enabled{
+  @apply m-0 p-0;
+}
+
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card{
+  @apply [&_legend.gigya-legend]:hidden [&_fieldset.gigya-fieldset.gigya-phone-number-input]:mt-[10px] [&_fieldset.gigya-fieldset.gigya-phone-number-input]:bg-white  [&_fieldset.gigya-fieldset.gigya-phone-number-input]:relative ;
+}
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card fieldset.gigya-fieldset.gigya-phone-number-input {
+  @apply [&_#additional-input]:hidden [&>*:nth-child(4)]:!hidden;
+}
+/* .common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card input.gigya-input-text.gigya-subscriber-phone-number-input{
+  @apply absolute left-0 bg-transparent !rounded-none border-solid !border-t-0 !border-l-0 !border-r-0  !py-[5px] !border-b-2 !border-[#ddd] !h-auto !w-full placeholder:!text-transparent !pl-[20px] focus:shadow-none !shadow-none text-black !hidden; 
+} */
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card .gigya-composite-control-phone-number-input{
+  @apply [&_#gigya-tfa-register-carrier-charges]:text-body [&_#gigya-tfa-register-carrier-charges]:text-black  ;
+}
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card select.gigya-country-code-select{
+  @apply focus:outline-none focus:!border-none focus:!border-0 !border-none !bg-none  !appearance-none !w-auto  !max-w-[19px] !p-0 !text-body !shadow-none placeholder:!text-black !text-black;
+}
+
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card .gigya-multi-choice-item.gigya-tfa-method-selection-sms-option{
+  @apply m-0 bg-brandSecondary w-[99%] [&_label]:!text-white [&_label]:cursor-pointer [&_input]:hidden justify-center [&_label]:!text-base rounded-full py-[15px] border-[2px] border-brandSecondary border-solid cursor-pointer;
+}
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card .gigya-multi-choice-item.gigya-tfa-method-selection-voice-option label{
+  font-family: var(--poppins) !important;
+}
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card .gigya-multi-choice-item.gigya-tfa-method-selection-voice-option{
+  @apply  m-0 bg-white w-[99%] [&_label]:!text-brandSecondary [&_label]:cursor-pointer [&_input]:hidden justify-center [&_label]:!text-body rounded-full py-[15px] border-[2px] border-brandSecondary border-solid cursor-pointer;
+}
+.common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card fieldset.gigya-fieldset.gigya-tfa-method-selection{
+  @apply flex-col gap-5 mt-6; 
+}
+/* .common-gigya .gigya-profile-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-body .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-card .gigya-input-submit.gigya-tfa-continue-button{
+  @apply hidden;
+} */
+
+/* change password  */
+.common-gigya .gigya-screen.v2.portrait {
+  @apply !max-w-full lgs:!max-w-[464px] w-full !pt-6 !pb-[10px] relative;
+}
+
+.common-gigya .gigya-Password-Switch-Control, .lite-registration .gigya-Password-Switch-Control, body #Lite-Account-Progression-Password-Switch, body #Lite-Account-Progression-Confirm-Password-Switch, .common-gigya .gigya-composite-control.gigya-composite-control-password input[type="text"]+.gigya-password-strength.gigya-reset+.gigya-Password-Switch-Control, .common-gigya .gigya-composite-control.gigya-composite-control-password input[type="text"]+.gigya-Password-Switch-Control, .common-gigya .gigya-composite-control.gigya-composite-control-password .gigya-input-password.gigya-error+.gigya-Password-Switch-Control, .common-gigya .gigya-composite-control.gigya-composite-control-password .gigya-input-password.gigya-error+.gigya-password-strength.gigya-reset+.gigya-Password-Switch-Control, .common-gigya .gigya-composite-control.gigya-composite-control-password .gigya-input-password.gigya-error[type="text"]+.gigya-Password-Switch-Control, .common-gigya .gigya-composite-control.gigya-composite-control-password .gigya-input-password.gigya-error[type="text"]+.gigya-password-strength.gigya-reset+.gigya-Password-Switch-Control {
+  @apply !absolute !top-[28px] !right-[16px] flex justify-center items-center md:w-6 h-6 bg-no-repeat bg-center cursor-pointer bg-brandWhite pl-2;
+}
+.lite-registration .gigya-Password-Switch-Control, body #Lite-Account-Progression-Password-Switch{
+  @apply !top-[16px];
+}
+.common-gigya .gigya-Password-Switch-Control img, .lite-registration .gigya-Password-Switch-Control img{
+  @apply !hidden;
+}
+.common-gigya .gigya-Password-Switch-Control, .lite-registration .gigya-Password-Switch-Control{
+  @apply after:content-[''] after:bg-[url(/eye.svg)] after:bg-no-repeat after:bg-center after:bg-contain after:w-6 after:h-6;
+}
+.common-gigya input[type="text"]+.gigya-Password-Switch-Control, .common-gigya input[type="text"]+div+.gigya-Password-Switch-Control, .lite-registration input[type="text"]+div+.gigya-Password-Switch-Control, .lite-registration input[type="text"]+.gigya-Password-Switch-Control{
+  @apply after:content-[''] after:!bg-[url(/close_eye.svg)] after:bg-no-repeat after:bg-center after:bg-contain ;
+}
+.common-gigya .gigya-layout-row .gigya-composite-control input[type="text"],
+.common-gigya .gigya-layout-row .gigya-composite-control input[type="password"],
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell .gigya-composite-control-password input[type="password"] {
+  @apply md:h-[56px];
+  font-family: var(--poppins) !important;
+}
+
+.change-password .gigya-reset-password-form .gigya-layout-row .gigya-composite-control {
+  @apply relative;
+}
+.change-password .gigya-reset-password-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-header{
+  @apply !pb-6;
+}
+.change-password .gigya-reset-password-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-submit{
+  @apply !pt-2;
+}
+
+.common-gigya.gigya-profile .gigya-tfa-form .gigya-composite-control.gigya-composite-control-tfa-widget.gigya-composite-control-tfa-edit .gigya-tfa.gigya-reset .gig-tfa-container .gig-tfa-provider-wrapper .gig-tfa-phone-edit-header-text{
+  @apply font-bold text-brandBlack;
+}
+
+.common-gigya .gigya-layout-row .gigya-composite-control.gigya-composite-control-label a,
+.common-gigya .gigya-layout-row .gigya-composite-control.gigya-composite-control-label#lp-having-trouble-copy a,
+.common-gigya .gigya-layout-row .gigya-composite-control.gigya-composite-control-link {
+  @apply text-brandSecondary !underline hover:!no-underline;
+}
+
+.gigya-screen.portrait div.gigya-tfa .gig-tfa-container .gig-tfa-phone-edit-link{
+  @apply md:!bg-brandSecondary md:!h-10;
+}
+.common-gigya .gigya-composite-control-password .gigya-label ~ .gigya-Password-Switch-Control {
+  @apply !top-[47px];
+}
+
+/* lite-registration Profile Completion */
+.lite-registration .gigya-register-form .with-social-login .gigya-composite-control.custom-shown-fields,
+.lite-registration .gigya-register-form .with-site-login .gigya-composite-control.gigya-composite-control-password,
+.lite-registration .gigya-register-form .with-site-login .gigya-composite-control.gigya-composite-control-textbox {
+  @apply !pb-0 [&_.gigya-error-msg]:!-bottom-[2px] [&_.gigya-error-msg]:!pb-2 [&+.gigya-composite-control-label.sceneNumber]:text-[14px] [&+.gigya-composite-control-label.sceneNumber]:!mt-0 [&+.gigya-composite-control-label.sceneNumber]:!pb-4 [&+.gigya-composite-control-label.sceneNumber]:text-left;
+}
+
+/* .lite-registration .gigya-register-form .with-social-login .gigya-composite-control.custom-shown-fields input[type="text"],
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell .gigya-composite-control-password input[type="password"],
+.lite-registration .gigya-register-form .with-site-login .gigya-composite-control.gigya-composite-control-textbox input[type="text"] {
+  @apply !mb-6 !py-0;
+} */
+
+.lite-registration .gigya-screen label.gigya-composite-control.gigya-composite-control-label.gigya-label-extrapad {
+  @apply w-full py-6 !text-body text-brandBlack text-left;
+  font-family: var(--poppins);
+}
+.lite-registration .gigya-screen-caption {
+  @apply  font-sans text-3xl !border-solid !border-b-4 text-brandBlack !border-b-brandSecondary !pt-0 font-extrabold  pb-4 text-left;
+}
+.lite-registration .gigya-style-modern h1 {
+  @apply pl-0 text-center md:!max-w-full;
+}
+.lite-registration .gigya-screen.portrait {
+  @apply !w-full !p-0 md:!max-w-full;
+}
+.lite-registration .gigya-screen.portrait .copyTextsmall {
+  @apply text-sm w-full;
+  font-family: var(--poppins);
+}
+.lite-registration .gigya-layout-row .gigya-composite-control {
+  @apply relative;
+}
+.lite-registration .gigya-layout-row.with-two-inputs .gigya-layout-cell {
+  @apply max-w-full w-full;
+}
+.lite-registration .gigya-layout-row.with-two-inputs .gigya-layout-cell .gigya-composite-control {
+  @apply !px-0;
+}
+
+.lite-registration .gigya-layout-row .gigya-composite-control input[type="text"],
+.scenePlusform .gigya-layout-row .gigya-composite-control input[type="text"],
+.gigya-profile .gigya-layout-row .gigya-composite-control input[type="text"],
+.lite-registration .gigya-layout-cell input[type="text"] {
+  @apply !text-base !text-brandBlack h-[56px] placeholder-brandBlack;
+  font-family: var(--poppins);
+}
+
+
+.lite-registration .gigya-screen-loader{
+  @apply !bg-[url(/loader.svg)] animate-spin bg-[length:32px] bg-no-repeat bg-center ;
+}
+.common-gigya div.gigya-screen-loader, .gig-tfa-provider-loader {
+  @apply !bg-[url(/loader.svg)] bg-center !bg-[51px,51px] min-w-[51px] min-h-[51px];
+  }
+
+.lite-registration .gigya-layout-row .gigya-composite-control.gigya-composite-control-checkbox .gigya-error-msg {
+  @apply md:!ml-0;
+}
+.lite-registration .gigya-composite-control .gigya-checkbox-container.gigya-terms-error{
+  @apply !shadow-none !p-0 !border-none;
+}
+
+.lite-registration .gigya-composite-control.gigya-composite-control-checkbox label span {
+  @apply !text-body text-brandBlack font-normal;
+  font-family: var(--poppins);
+}
+.lite-registration .gigya-composite-control.gigya-composite-control-checkbox label span a {
+  @apply text-brandSecondary !text-body !font-normal underline hover:no-underline;
+}
+.lite-registration .gigya-composite-control.gigya-composite-control-submit input {
+  @apply bg-brandSecondary rounded-full text-body h-10 w-[143px] hover:bg-brandSecondary md:m-0;
+  font-family: var(--poppins);
+}
+.lite-registration .agree-copytext {
+  @apply !text-sm text-brandBlack;
+  font-family: var(--poppins);
+}
+.gigya-screen #gigya-subscribe-with-email-form .gigya-composite-control.gigya-composite-control-submit{
+  @apply md:pb-2.5;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form h2.gigya-composite-control.gigya-composite-control-header {
+  @apply !py-6 !text-body text-brandBlack !font-normal;
+  font-family: var(--poppins);
+}
+
+.lite-registration .gigya-register-form .with-social-login .gigya-composite-control.custom-shown-fields input[type="text"],
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell .gigya-composite-control-password input[type="password"], .lite-registration .gigya-register-form .with-site-login .gigya-composite-control.gigya-composite-control-textbox input[type="text"] {
+  @apply mb-6 !py-0;
+}
+.common-gigya .gigya-layout-row .gigya-layout-cell:first-child {
+  @apply md:pr-1 box-border;
+}
+.common-gigya .gigya-layout-row .gigya-layout-cell:last-child {
+  @apply md:pl-1 box-border;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .scene-feature-wrapper+.gigya-composite-control-submit {
+  @apply !text-center !pt-[6px] !pb-6 !mt-0 [&_input[type="submit"]]:!mb-0;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell {
+  @apply lgs:w-1/2 w-full float-left text-center box-border first:lgs:pr-3 last:lgs:!pl-3;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-cell.responsive.under-site-login a {
+  @apply md:border-[1px] border-grey350 rounded-full px-6 py-[10px] border-solid !text-brandBlack no-underline hover:underline text-body font-normal;
+}
+
+.gigya-screen .gigya-composite-control-image{
+  @apply flex justify-center;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .scene-feature-wrapper .gigya-composite-control-image{
+  @apply pb-4 pt-6;
+}
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .scene-feature-wrapper .gigya-composite-control-image .gigya-image {
+  @apply !bg-[url(/scene_plus.svg)] bg-no-repeat bg-auto bg-center text-center md:max-w-[120px] !min-h-[39px] !m-0 mx-auto;
+}
+
+.lite-registration .gigya-style-modern .gigya-screen .gigya-register-form .gigya-layout-row.with-two-inputs .gigya-layout-cell:last-child .gigya-composite-control-image .gigya-image{
+  @apply !bg-[url(/scene-card-vertical.jpg)] !w-[150px] !min-h-[200px];
+}
+
+.lite-registration .gigya-style-modern .gigya-screen .gigya-composite-control-multi-choice .gigya-multi-choice-item label::after{
+  @apply !left-[4px] md:!left-[-3px] !top-[4px];
+}
+.lite-registration .gigya-otp-update-form .gigya-layout-row .gigya-composite-control{
+  @apply text-center;
+}
+.lite-registration .gigya-otp-update-form .gigya-layout-row .gigya-composite-control.gigya-composite-control-textbox{
+  @apply lg:w-[444px];
+}
+
+.gigya-update-profile-screen  label#lp-having-trouble-copy{
+  @apply !pt-0;
+}
+.gigya-screen .gigya-composite-control.gigya-composite-control-tfa-registration-widget .gigya-composite-control-phone-number-input:before{
+  background-image: none!important;
+}
+
+.common-gigya .gigya-screen#gigya-change-password-screen .gigya-layout-row .gigya-composite-control.gigya-composite-control-submit{
+ @apply mt-2;
+}
+.common-gigya #gigya-reset-password-success-screen .gigya-layout-row .gigya-composite-control.gigya-composite-control-label {
+  @apply !pb-0;
+}
+#gigya-tfa-verification-screen .gigya-composite-control.gigya-composite-control-label{
+  @apply md:!pb-6 ;
+}
+
+.gigya-screen[data-screenset-element-id="gigya-subscribe-with-email-screen"] .gigya-composite-control.gigya-composite-control-checkbox .gigya-checkbox-container {
+  @apply relative ;
+}
+.gigya-screen[data-screenset-element-id="gigya-subscribe-with-email-screen"] .gigya-composite-control.gigya-composite-control-checkbox input[type=checkbox] {
+  @apply !block absolute left-4 h-full w-[18px] top-0 opacity-0;
+}
+body[data-whatinput="keyboard"] .gigya-screen[data-screenset-element-id="gigya-subscribe-with-email-screen"] .gigya-composite-control.gigya-composite-control-checkbox input[type=checkbox]:focus + .gigya-label:before{
+  @apply outline outline-brandSecondary ;
+}
+
+.gigya-screen .gigya-composite-control.gigya-composite-control-tfa-registration-widget .gigya-composite-control-phone-number-input fieldset.gigya-phone-number-input .gigya-input-text{
+  margin-bottom: 2px;
+}
+
+.gigya-style-modern .gigya-screen[data-screenset-element-id="gigya-lite-account-progression-screen"] .gigya-layout-cell .gigya-layout-row{
+  @apply after:!border-0;
+}
+#gsubscribe_content .gigya-screen.portrait[data-screenset-element-id="gigya-email-code-verification-screen"] .gigya-otp-update-form .gigya-composite-control.gigya-composite-control-textbox{
+  @apply max-w-[560px];
+}
+#gsubscribe_content .gigya-screen.portrait[data-screenset-element-id="gigya-email-code-verification-screen"] .gigya-otp-update-form .gigya-composite-control.gigya-composite-control-textbox input.gigya-input-text{
+  @apply tracking-[92px];
+}
+
+.gigya-screen.portrait div.gigya-tfa .gig-tfa-container .gig-tfa-button-container .gig-tfa-button,
+.gigya-screen.portrait div.gigya-tfa .gig-tfa-container .gig-tfa-button-container .gig-tfa-button-submit,
+form#gigya-profile-form .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-phone-number-verification+input.gigya-input-submit.gigya-tfa-continue-button{
+  @apply md:max-w-[195px] md:!block md:!mx-auto;
+}
+
+.gigya-screen.preferences_cmnDiv .gigya-composite-control.gigya-composite-control-checkbox{
+  @apply pt-0;
+}
+form#gigya-profile-form .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset .gigya-phone-number-verification .verify-code-wrapper, form#gigya-tfa-form .gigya-composite-control.gigya-composite-control-tfa-widget.gigya-composite-control-tfa-edit div.gig-tfa-provider-wrapper .verify-code-wrapper{
+  @apply max-[990px]:!w-[600px];
+}
+body form#gigya-profile-form .gigya-composite-control.gigya-composite-control-tfa-registration-widget.gigya-reset .gigya-tfa-widget-method.gigya-tfa-phone-method.gigya-reset[style="display: block;"] .gigya-card-body.gigya-container.gigya-container-enabled .gigya-tfa-registration-method-send-code-step fieldset.gigya-fieldset.gigya-phone-number-input .ca_number, form#gigya-tfa-form .gigya-composite-control.gigya-composite-control-tfa-widget.gigya-composite-control-tfa-edit .gigya-tfa.gigya-reset .gig-tfa-provider-wrapper span.ca_number{
+  @apply !z-[1];
+}
+.gigya-style-modern div#email-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#other-email-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#category-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#lifestyle-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#pharmacy-prefernces-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#dietary-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading, 
+.gigya-style-modern div#household-preferences-screen h2.gigya-composite-control.gigya-composite-control-header.gigya_preferenceHeading {
+    @apply !hidden;
+}

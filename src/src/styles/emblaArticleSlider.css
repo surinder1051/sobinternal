@@ -1,0 +1,51 @@
+
+.embla__wrapper.embla_ShopSlider .embla__row .embla__container .embla__slide .bg-white{
+  @apply h-full;
+
+}
+@media (max-width: 1024.91px) {
+  .embla__wrapper.embla_ShopSlider.embla_relatedArticle .embla__row .embla__container .embla__slide {
+  @apply pl-0 flex-grow-0 flex-shrink-0 !basis-[46.5%];
+}
+.embla__wrapper.embla_ShopSlider .embla__row .embla__container{
+  
+  @apply gap-[24px] mr-[8px] pl-0;
+}
+}
+@media (max-width: 767.91px) {
+  .embla__wrapper.embla_ShopSlider.embla_relatedArticle .embla__row .embla__container .embla__slide, .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide {
+    @apply pl-0 flex-grow-0 flex-shrink-0 !basis-[46%];
+  }
+  .embla__wrapper.embla_ShopSlider .embla__row .embla__container{
+    @apply ml-1;
+  }
+
+  .embla__wrapper.embla_ShopSlider.embla_ArticleSlider .embla__row .embla__container,
+  .embla__wrapper.embla_ShopSlider.embla_relatedArticle .embla__row .embla__container {
+    @apply ml-[4px]
+ }
+}
+@media (max-width: 480.98px) {
+
+ .embla__wrapper.embla_ShopSlider.embla_relatedArticle .embla__row .embla__container .embla__slide, .embla__wrapper.embla_ExclusiveSlider .embla__row .embla__container .embla__slide{
+  @apply !basis-[70%]
+ }
+}
+@media (max-width: 576.91px) {
+
+  .embla__wrapper.embla_ShopSlider.embla_ArticleSlider .embla__row .embla__container .embla__slide {
+    
+    @apply !basis-[46.5%] mb-0 pb-0
+ }
+ .embla__wrapper.embla_ShopSlider.embla_relatedArticle .embla__row .embla__container .embla__slide {
+  @apply !basis-[80.8%] mb-0
+
+}
+}
+
+@media (max-width: 413.91px) {
+
+  .embla__wrapper.embla_ShopSlider.embla_ArticleSlider .embla__row .embla__container .embla__slide {
+    @apply !basis-[80.5%] mb-0
+ }
+}

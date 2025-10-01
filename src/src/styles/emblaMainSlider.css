@@ -1,0 +1,56 @@
+.embla__wrapper.embla_mainSlider {
+  @apply overflow-hidden relative;
+}
+.embla__wrapper.embla_mainSlider .embla__row {
+ @apply mx-0;
+}
+.embla__wrapper.embla_mainSlider .embla__row .embla__viewport {
+ @apply !p-0;
+}
+.embla__wrapper .embla__row .embla__viewport .embla__container .embla__slide{
+  @apply pb-0;
+}
+@media (max-width: 1199px) {
+  .embla__wrapper.embla_mainSlider .embla__container{
+    @apply ml-0;
+  }
+  .embla__wrapper.embla_mainSlider .embla__container .embla__slide{
+    @apply pl-0;
+  }
+}
+@media (max-width:1023px){
+.embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--prev, .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--next{
+  @apply !hidden; 
+ }
+}
+@media (max-width:374px){
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__dots{
+    @apply gap-[5px];
+  }
+}
+@media (min-width: 1024px) {
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls {
+   @apply mt-[12px] py-[2px];
+ }
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons {
+  @apply w-[100%] items-center justify-center py-[1px]; 
+ }
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--prev {
+    @apply h-[calc(100%-46px)]  absolute top-0 left-0 border-none rounded-none w-auto justify-start pl-[0] pr-0;
+ }
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--prev span {
+    @apply bg-brandWhite rounded-[50%] w-[40px] h-[40px] flex items-center justify-center ml-[24px];
+ }
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--next {
+    @apply h-[calc(100%-46px)]  absolute top-0 right-0 border-none rounded-none w-auto justify-start pl-[0] px-0;
+
+ }
+  .embla__wrapper.embla_mainSlider .embla__row .embla__controls .embla__buttons .embla__button--next span {
+    @apply bg-brandWhite rounded-[50%] w-[40px] h-[40px] flex items-center justify-center mr-[24px];
+ }
+ 
+ .embla__wrapper.embla_mainSlider .embla__slide--active {
+  @apply before:absolute before:w-[200px] before:h-[350px] before:top-0 before:z-[99] before:bg-blackgradientleft before:left-0 after:absolute after:w-[200px] after:h-[350px] after:top-0  after:bg-blackgradientright after:left-auto after:right-0 after:z-[99];
+}
+
+}
